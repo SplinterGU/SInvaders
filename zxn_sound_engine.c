@@ -72,7 +72,7 @@ void dma_transfer_sample(void *source, uint16_t length, uint8_t scaler, int loop
     dma_code_sample_io.wr5 = (loop ? SAMPLE_LOOP : SAMPLE_NOLOOP);
     dma_code_sample_io.dest = (void *)SAMPLE_COVOXPORT;
 
-    z80_otir(&dma_code_sample_io, (uint8_t)&IO_DMA, sizeof(dma_code_sample_io));
+    z80_otir(&dma_code_sample_io, __IO_DMA, sizeof(dma_code_sample_io));
 }
 
 /* sound */

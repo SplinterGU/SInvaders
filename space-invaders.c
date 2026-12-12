@@ -43,7 +43,9 @@ long heap;
 /* ********************************************* */
 
 #ifdef __ZXN__
-#define REG_LAYER_2_CONTROL  112
+#ifndef REG_LAYER_2_CONTROL
+#define REG_LAYER_2_CONTROL  0x70
+#endif
 #define LAYER_2_320x256x8    0x10
 
 /* ********************************************* */
